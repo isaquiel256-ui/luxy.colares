@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxy Colares</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Luxy Colares</h1>
+    <p>Os colares mais elegantes do Brasil</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Produtos</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <section class="banner">
+    <h2>Brilhe com Elegância</h2>
+    <p>Colares modernos e sofisticados</p>
+  </section>
+
+  <section class="produtos">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?q=80&w=800&auto=format&fit=crop">
+
+      <div class="info">
+        <h3>Colar Ouro Premium</h3>
+
+        <p>Design luxuoso banhado a ouro.</p>
+
+        <div class="preco">R$ 199,90</div>
+
+        <button onclick="comprar('Colar Ouro Premium')">
+          Comprar
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=800&auto=format&fit=crop">
+
+      <div class="info">
+        <h3>Colar Prata Elegance</h3>
+
+        <p>Perfeito para qualquer ocasião.</p>
+
+        <div class="preco">R$ 149,90</div>
+
+        <button onclick="comprar('Colar Prata Elegance')">
+          Comprar
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=800&auto=format&fit=crop">
+
+      <div class="info">
+        <h3>Colar Pérola Chic</h3>
+
+        <p>Elegância e sofisticação.</p>
+
+        <div class="preco">R$ 249,90</div>
+
+        <button onclick="comprar('Colar Pérola Chic')">
+          Comprar
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="contato">
+
+    <h2>Contato</h2>
+
+    <p><strong>Loja:</strong> Luxy Colares</p>
+
+    <p><strong>Endereço:</strong>
+      Avenida Paulista, 1200 - São Paulo/SP
+    </p>
+
+    <p><strong>Telefone:</strong>
+      (11) 99999-8888
+    </p>
+
+    <p><strong>Email:</strong>
+      contato@luxycolares.com.br
+    </p>
+
+    <p><strong>Site:</strong>
+      www.luxycolares.com.br
+    </p>
+
+  </section>
+
+  <div class="carrinho">
+    <h3>🛒 Carrinho</h3>
+
+    <ul id="lista"></ul>
+
+    <p>Total de itens:
+      <span id="total">0</span>
+    </p>
+  </div>
+
+  <footer>
+    © 2026 Luxy Colares
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
